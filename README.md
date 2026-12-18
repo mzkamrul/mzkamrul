@@ -24,6 +24,7 @@ Outside of that, I travel and make travel content on YouTube. Lately I've been w
 [![YouTube](https://img.shields.io/badge/YouTube-MZ%20Kamrul-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@mzkamrul)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Masuduzzaman%20Kamrul-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Masuduzzaman-Kamrul)
 [![Academia](https://img.shields.io/badge/Academia.edu-Masuduzzaman%20Kamrul-41454A?style=flat-square&logo=academia&logoColor=white)](https://ks.academia.edu/MasuduzzamanKamrul)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Masuduzzaman%20Kamrul-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=hi1YvRgAAAAJ&hl=en)
 
 - Website: [mzkamrul.com](https://mzkamrul.com)
 - LinkedIn: [linkedin.com/in/masuduzzaman-kamrul-7001b9154](https://www.linkedin.com/in/masuduzzaman-kamrul-7001b9154/)
@@ -32,8 +33,38 @@ Outside of that, I travel and make travel content on YouTube. Lately I've been w
 - YouTube: [MZ Kamrul](https://youtube.com/@mzkamrul)
 - ResearchGate: [Masuduzzaman Kamrul](https://www.researchgate.net/profile/Masuduzzaman-Kamrul)
 - Academia.edu: [Masuduzzaman Kamrul](https://ks.academia.edu/MasuduzzamanKamrul)
+- Google Scholar: [Masuduzzaman Kamrul](https://scholar.google.com/citations?user=hi1YvRgAAAAJ&hl=en)
 - Applyly: [applyly.com.bd](https://www.applyly.com.bd)
 - MasuLab Creative Studio: [masulabstudio.com](https://masulabstudio.com)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
